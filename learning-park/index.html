@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>小伃超棒學習園區</title>
+<meta name="claude:search" content="國小三年級上學期的國語練習網站。選好課次就能看生字總覽、注音、筆順，做生字小測驗和改錯字，也有成語小達人、唐詩筆順、注音專區，還能印直式練習卷和習字簿。粉色貼紙風封面，方格與星星背景。">
+<meta name="description" content="國小三年級國語練習：生字、筆順、小測驗、改錯字、成語、唐詩和可以列印的練習卷。">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iansui&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="bar" id="bar" aria-label="主選單" hidden><button class="home" data-go="home"><img id="homeImg" alt="" width="34" height="34">首頁</button><div class="nav" id="nav"></div></nav>
+  <main id="view-home"><p class="panel">園區正在開門…</p></main>
+  <main id="view-chars" hidden></main>
+  <main id="view-strokes" hidden></main>
+  <main id="view-quiz" hidden></main>
+  <main id="view-typo" hidden></main>
+  <main id="view-idioms" hidden><iframe class="frame" data-src="apps/idioms.html" title="成語小達人"></iframe></main>
+  <main id="view-poems" hidden><iframe class="frame" data-src="apps/poems.html" title="唐詩筆順練習"></iframe></main>
+  <main id="view-print" hidden></main>
+  <main id="view-custom" hidden></main>
+  <main id="view-zhuyin" hidden></main>
+  <main id="view-book" hidden></main>
+  <main id="view-about" hidden></main>
+</div>
+<div id="toast" role="status" hidden></div>
+<script src="config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/views.js"></script>
+<script src="js/print.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
